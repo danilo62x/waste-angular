@@ -1,0 +1,811 @@
+{
+  "brand": "Ciclo",
+  "brandFull": "Ciclo — Waste & Recycling",
+  "common": {
+    "search": "Search",
+    "noResults": "No results",
+    "previous": "Previous",
+    "next": "Next",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "remove": "Remove",
+    "add": "Add",
+    "all": "All",
+    "theme": "Theme",
+    "loading": "Loading",
+    "actions": "Actions",
+    "status": "Status",
+    "viewAll": "View all",
+    "optional": "optional",
+    "filters": "Filters",
+    "clearFilters": "Clear filters",
+    "sortBy": "Sort by",
+    "total": "Total",
+    "details": "Details",
+    "yes": "Yes",
+    "no": "No",
+    "none": "None",
+    "grid": "Grid",
+    "list": "List",
+    "date": "Date",
+    "period": "Period",
+    "month": "Month",
+    "client": "Client",
+    "material": "Material",
+    "vehicle": "Vehicle",
+    "driver": "Driver",
+    "route": "Route",
+    "weight": "Weight",
+    "print": "Print",
+    "export": "Export",
+    "apply": "Apply",
+    "today": "Today",
+    "estimate": "estimate",
+    "class": "Class",
+    "stream": "Stream",
+    "kg": "kg",
+    "ton": "t",
+    "perTon": "per tonne",
+    "itemsCount_one": "{{count}} item",
+    "itemsCount_other": "{{count}} items",
+    "clientsCount_one": "{{count}} client",
+    "clientsCount_other": "{{count}} clients",
+    "stopsCount_one": "{{count}} stop",
+    "stopsCount_other": "{{count}} stops",
+    "materialsCount_one": "{{count}} material",
+    "materialsCount_other": "{{count}} materials",
+    "routesCount_one": "{{count}} route",
+    "routesCount_other": "{{count}} routes",
+    "ticketsCount_one": "{{count}} ticket",
+    "ticketsCount_other": "{{count}} tickets",
+    "reasonsCount_one": "{{count}} blocker",
+    "reasonsCount_other": "{{count}} blockers"
+  },
+  "nav": {
+    "home": "Home",
+    "materials": "What we recycle",
+    "services": "Services",
+    "schedule": "Book a pickup",
+    "transparency": "Transparency",
+    "login": "Sign in",
+    "register": "Sign up",
+    "dashboard": "Operations area"
+  },
+  "appNav": {
+    "operationSection": "Operations",
+    "registrySection": "Records",
+    "accountSection": "Account",
+    "dashboard": "Overview",
+    "routes": "Routes",
+    "pickups": "Pickups",
+    "scale": "Weighbridge",
+    "mtr": "Manifests",
+    "clients": "Clients",
+    "materials": "Materials & pricing",
+    "reports": "Reports",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "collapse": "Collapse menu",
+    "logout": "Sign out",
+    "viewSite": "View the public site",
+    "newRoute": "New route",
+    "alertTitle": "Needs attention",
+    "alertDesc_one": "{{count}} route over capacity",
+    "alertDesc_other": "{{count}} routes over capacity",
+    "openAlert": "Open the routes"
+  },
+  "auth": {
+    "loginTitle": "Sign in to the operations area",
+    "loginSubtitle": "Plan the route, weigh the truck, issue the manifest and close the month.",
+    "registerTitle": "Create an account",
+    "registerSubtitle": "Sign up to follow the pickups on your contract.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "remember": "Remember me",
+    "forgot": "Forgot password",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in",
+    "registerCta": "Create account",
+    "registering": "Creating",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in",
+    "loginError": "Could not sign in. Check the details and try again.",
+    "loginSuccess": "Welcome back.",
+    "registerSuccess": "Account created.",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password work in this demo.",
+    "terms": "I have read and accept the service agreement and the privacy policy."
+  },
+  "stream": {
+    "reciclavel": "Recyclable",
+    "organico": "Organic",
+    "rejeito": "Residual",
+    "perigoso": "Hazardous"
+  },
+  "wasteClass": {
+    "I": "Class I",
+    "II-A": "Class II-A",
+    "II-B": "Class II-B",
+    "I_desc": "Hazardous",
+    "II-A_desc": "Non-inert",
+    "II-B_desc": "Inert"
+  },
+  "kind": {
+    "condominio": "Residential building",
+    "escola": "School",
+    "industria": "Industry",
+    "comercio": "Retail",
+    "evento": "Event"
+  },
+  "frequency": {
+    "semanal": "Weekly",
+    "quinzenal": "Fortnightly",
+    "mensal": "Monthly",
+    "sob-demanda": "On demand"
+  },
+  "pickupStatus": {
+    "solicitada": "Requested",
+    "agendada": "Scheduled",
+    "em-rota": "On route",
+    "coletada": "Collected",
+    "cancelada": "Cancelled"
+  },
+  "routeStatus": {
+    "planejada": "Planned",
+    "em-curso": "Running",
+    "concluida": "Finished"
+  },
+  "mtrStatus": {
+    "rascunho": "Draft",
+    "emitido": "Issued",
+    "recebido": "Received",
+    "cancelado": "Cancelled"
+  },
+  "destinationKind": {
+    "aterro": "Landfill",
+    "triagem": "Sorting facility",
+    "compostagem": "Composting",
+    "coprocessamento": "Co-processing"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Source separation you can audit",
+      "title": "Waste leaves your building with a name, a weight and a destination",
+      "subtitle": "We collect it, weigh it on the bridge and issue the manifest. You get the month's landfill diversion rate — and when the recyclables are worth more than the disposal costs, the invoice closes in your favour.",
+      "cta": "Book a pickup",
+      "secondary": "See what we recycle",
+      "badge": "Permit CADRI 118.4402"
+    },
+    "stats": {
+      "title": "The last 12 months, straight off the weighbridge",
+      "diverted": "Diverted from landfill",
+      "total": "Total collected",
+      "rate": "Diversion rate",
+      "co2": "CO₂e avoided",
+      "clients": "Active clients",
+      "note": "Every figure is derived from the period's weighings — none of them is typed in."
+    },
+    "how": {
+      "title": "How it works",
+      "subtitle": "Four steps between the request and the signed report.",
+      "s1": { "title": "Assessment", "text": "We visit, measure the volume per stream and set the bins for each floor." },
+      "s2": { "title": "Pickup inside the window", "text": "The route respects the service window and the vehicle's payload limit." },
+      "s3": { "title": "Weighbridge and split", "text": "Weigh in and out: the net load is split per material and checked before it closes." },
+      "s4": { "title": "Manifest and report", "text": "Manifest issued to a licensed facility and the diversion rate on your dashboard." }
+    },
+    "kinds": {
+      "title": "Who we serve",
+      "subtitle": "Each kind of generator has its own logistics — and its own contract.",
+      "condominio": "Weekly door-to-door pickup, resident guidance and a report for the owners' meeting.",
+      "escola": "Teaching programme, kitchen organics and e-waste disposal.",
+      "industria": "High volume, class I under control and manifests checked against the facility's permit.",
+      "comercio": "Cardboard and glass at high turnover, with a window outside peak hours.",
+      "evento": "Set-up, on-site sorting crew and a diversion report when the event ends."
+    },
+    "materials": {
+      "title": "What goes in the truck",
+      "subtitle": "Twelve materials across four streams, with the price per tonne in the open.",
+      "cta": "See the full list"
+    },
+    "testimonials": {
+      "title": "People already measuring their own waste",
+      "subtitle": "Three contracts, three different reasons."
+    },
+    "cta": {
+      "title": "Want to know how much of your waste can leave the landfill?",
+      "text": "We run the assessment at no cost and return the per-stream estimate within a week.",
+      "button": "Book a pickup"
+    }
+  },
+  "materials": {
+    "title": "What we recycle",
+    "subtitle": "Search the material, see whether it goes in the truck, how to prepare it and where it ends up.",
+    "searchPlaceholder": "Cardboard, organics, lamps…",
+    "filterStream": "Stream",
+    "accepted": "Accepted",
+    "notAccepted": "Not accepted",
+    "why": "Why",
+    "howToPrepare": "How to prepare it",
+    "destination": "Final destination",
+    "price": "Price per tonne",
+    "priceCredit": "We pay the generator",
+    "priceDebit": "Disposal cost",
+    "priceZero": "No charge",
+    "priceNote": "A negative price is a credit on the invoice: whoever generates it gets paid for the material.",
+    "co2": "CO₂e avoided per tonne",
+    "co2Note": "Table factor — an estimate, not a measurement.",
+    "empty": "No material matches that term",
+    "emptyDesc": "Try the common name or the stream (recyclable, organic, residual, hazardous).",
+    "cta": "Book a pickup for this material"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Four contracts, from the residential building to hazardous waste.",
+    "includesTitle": "What it includes",
+    "cta": "Request a quote",
+    "items": {
+      "programada": {
+        "name": "Scheduled pickup",
+        "desc": "A fixed weekly or fortnightly route, bins labelled per stream and a monthly diversion report."
+      },
+      "cacamba": {
+        "name": "Skip and roll-on",
+        "desc": "A stationary skip for construction, refurbishment and large generators, with scheduled swaps and bridge weighing."
+      },
+      "evento": {
+        "name": "Event pickup",
+        "desc": "A waste plan, an on-site sorting crew and a diversion report delivered within 72 hours."
+      },
+      "perigoso": {
+        "name": "Hazardous disposal",
+        "desc": "Class I with classification, packaging, licensed transport and a manifest checked against the facility's permit."
+      }
+    },
+    "includes": {
+      "bins": "Bins labelled per stream",
+      "route": "Fixed route with a service window",
+      "report": "Monthly landfill diversion report",
+      "mtr": "A manifest issued for every load",
+      "drop": "Skip dropped at the address",
+      "swap": "Scheduled swap without stopping the site",
+      "weight": "Weighing on a truck scale",
+      "plan": "Waste management plan for the event",
+      "staff": "On-site sorting crew",
+      "classify": "Waste classification under NBR 10004",
+      "pack": "Packaging and labelling to standard",
+      "licensed": "Facility licensed for the class"
+    }
+  },
+  "schedule": {
+    "title": "Book a pickup",
+    "subtitle": "Three steps: who generates it, what leaves and when we can come in.",
+    "steps": {
+      "one": "Generator",
+      "two": "Materials and volume",
+      "three": "Service window"
+    },
+    "step1": {
+      "title": "Who generates the waste",
+      "company": "Name of the building, school or company",
+      "kind": "Kind of generator",
+      "contact": "Contact person",
+      "email": "Email",
+      "phone": "Phone",
+      "city": "City",
+      "uf": "State"
+    },
+    "step2": {
+      "title": "What will leave",
+      "materials": "Materials",
+      "materialsHint": "Pick at least one. Materials we do not accept are not listed.",
+      "estimatedKg": "Estimated volume per pickup (kg)",
+      "estimatedHint": "A rough guess is fine — the weighbridge settles it."
+    },
+    "step3": {
+      "title": "When we can come in",
+      "date": "Preferred date",
+      "from": "From",
+      "to": "To",
+      "note": "Note for the driver",
+      "notePlaceholder": "Gate, ramp, garage clearance height…"
+    },
+    "next": "Continue",
+    "back": "Back",
+    "submit": "Send request",
+    "required": "Fill in the required fields on this step.",
+    "pickOne": "Pick at least one material.",
+    "summary": "Summary",
+    "success": "Request sent",
+    "successDesc": "We saved reference {{code}}. Operations confirms the window within one business day.",
+    "newRequest": "Send another request",
+    "seeMaterials": "See the material list"
+  },
+  "transparency": {
+    "title": "Transparency",
+    "subtitle": "The same number that goes into the client report, open for anyone to check.",
+    "kpi": {
+      "diverted": "Diverted from landfill",
+      "total": "Total weighed",
+      "rate": "Diversion rate",
+      "co2": "CO₂e avoided"
+    },
+    "monthTitle": "Tonnes diverted per month",
+    "monthSubtitle": "Recyclable plus organic against everything that crossed the weighbridge.",
+    "compositionTitle": "Composition by material",
+    "compositionSubtitle": "Each material's share of what was weighed in the period.",
+    "streamTitle": "Share by stream",
+    "methodTitle": "How the number is built",
+    "methodText": "The diversion rate is `(recyclable + organic) ÷ total weighed`. It all comes from the weighbridge split, with the tare deducted. CO₂e uses a fixed factor per material and is presented as an estimate.",
+    "period": "Last 12 months"
+  },
+  "dashboard": {
+    "title": "Overview",
+    "subtitle": "The operating day on one screen: payload, weighbridge and manifest.",
+    "kpi": {
+      "collectedToday": "Collected today",
+      "diversion": "Landfill diversion (30 d)",
+      "routesRunning": "Routes running",
+      "mtrPending": "Manifests pending"
+    },
+    "chart": {
+      "title": "Collection per day",
+      "subtitle": "Net weighbridge load over the last 30 days."
+    },
+    "composition": {
+      "title": "Composition by material",
+      "subtitle": "Share of the net load weighed over the last 30 days."
+    },
+    "alerts": {
+      "title": "Alerts",
+      "overload": "{{route}} is {{kg}} over capacity from stop {{order}} onwards",
+      "divergence": "Ticket {{ticket}} is {{pct}} off on the split",
+      "license": "{{name}} is licensed until {{date}}",
+      "drafts_one": "{{count}} manifest still in draft",
+      "drafts_other": "{{count}} manifests still in draft",
+      "none": "Nothing pending here.",
+      "noneDesc": "Routes within capacity, weighbridge reconciled and manifests up to date."
+    },
+    "routesToday": {
+      "title": "Today's routes",
+      "empty": "No route for today",
+      "emptyDesc": "Plan the day's route so the driver leaves with the stop order."
+    }
+  },
+  "routes": {
+    "title": "Routes",
+    "subtitle": "By day and by vehicle, with payload occupancy always in view.",
+    "filterDate": "Date",
+    "filterVehicle": "Vehicle",
+    "filterStatus": "Status",
+    "columns": {
+      "code": "Route",
+      "date": "Date",
+      "vehicle": "Vehicle",
+      "driver": "Driver",
+      "stops": "Stops",
+      "load": "Occupancy",
+      "status": "Status"
+    },
+    "overflowTitle": "Capacity exceeded",
+    "overflowText": "{{kg}} over the vehicle's limit, from stop {{order}} onwards.",
+    "withinCapacity": "Within capacity",
+    "open": "Open route",
+    "empty": "No route matches these filters",
+    "emptyDesc": "Change the day or the vehicle to see the plan.",
+    "onlyOverloaded": "Over capacity only"
+  },
+  "route": {
+    "back": "Back to routes",
+    "subtitle": "{{vehicle}} · {{driver}}",
+    "tabs": {
+      "stops": "Stops",
+      "map": "Map",
+      "run": "Run"
+    },
+    "load": {
+      "title": "Payload occupancy",
+      "used": "Estimated load",
+      "capacity": "Usable capacity",
+      "free": "Headroom",
+      "over": "Excess"
+    },
+    "stops": {
+      "title": "Stop sequence",
+      "subtitle": "Drag to reorder — the running total is recalculated on the spot.",
+      "order": "Order",
+      "generator": "Generator",
+      "window": "Window",
+      "kg": "Estimated",
+      "cumulative": "Running total",
+      "status": "Status",
+      "empty": "Route with no stops",
+      "emptyDesc": "Add the first generator so the driver has somewhere to start.",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "remove": "Remove from route",
+      "removed": "Stop removed from the route.",
+      "reordered": "Stop order updated."
+    },
+    "add": {
+      "title": "Fit in a stop",
+      "generator": "Generator",
+      "kg": "Estimated volume (kg)",
+      "from": "Window — from",
+      "to": "Window — to",
+      "note": "Note",
+      "cta": "Fit into the route",
+      "accepted": "Stop added: {{kg}} of headroom left.",
+      "refusedTitle": "This stop does not fit",
+      "refusedText": "With this stop the route would close at {{total}}, {{over}} over the {{capacity}} capacity of the {{vehicle}}. The load already passes the limit from stop {{order}} onwards.",
+      "refusedHint": "Drop a stop, split the volume or move it to a larger vehicle."
+    },
+    "map": {
+      "title": "Schematic path",
+      "subtitle": "The stops in service order — not a navigation route.",
+      "depot": "Depot",
+      "legendStop": "Stop",
+      "legendOver": "After the overflow"
+    },
+    "run": {
+      "title": "Driver checklist",
+      "subtitle": "What has to be done before, during and after the route.",
+      "progress": "{{done}} of {{total}} done",
+      "markCollected": "Mark collected",
+      "markSkipped": "Mark cancelled",
+      "statusChanged": "Stop status updated.",
+      "checklist": {
+        "c1": "Check the vehicle tare on the weighbridge before leaving",
+        "c2": "Take the bins labelled per stream",
+        "c3": "Log the arrival window at every stop",
+        "c4": "Never go past the vehicle's usable capacity",
+        "c5": "Weigh on the way back and close the split per material",
+        "c6": "Issue a manifest for every destination of the day"
+      }
+    }
+  },
+  "pickups": {
+    "title": "Pickups",
+    "subtitle": "Open requests and pickups already run on the routes.",
+    "tabs": {
+      "requests": "Requests",
+      "done": "Pickups on routes"
+    },
+    "columns": {
+      "code": "Reference",
+      "client": "Generator",
+      "kind": "Kind",
+      "materials": "Materials",
+      "kg": "Estimated",
+      "window": "Window",
+      "date": "Date",
+      "status": "Status",
+      "route": "Route",
+      "order": "Stop"
+    },
+    "filterStatus": "Status",
+    "filterClient": "Generator",
+    "filterMaterial": "Material",
+    "fromSite": "From the site",
+    "schedule": "Schedule",
+    "scheduled": "Request scheduled.",
+    "cancel": "Cancel",
+    "canceled": "Request cancelled.",
+    "empty": "No pickup matches these filters",
+    "emptyDesc": "Clear the filters or pick another period."
+  },
+  "scale": {
+    "title": "Weighbridge",
+    "subtitle": "Vehicle in and out, tare deducted and the split reconciled.",
+    "newTicket": "New ticket",
+    "ticket": "Ticket",
+    "route": "Route",
+    "vehicle": "Vehicle",
+    "operator": "Operator",
+    "in": "In",
+    "out": "Out",
+    "gross": "Gross",
+    "tare": "Tare",
+    "net": "Net",
+    "formula": "net = gross − tare",
+    "lines": "Split per material",
+    "addMaterial": "Add material",
+    "declared": "Split total",
+    "check": {
+      "title": "Split reconciliation",
+      "ok": "The split matches the bridge",
+      "okDesc": "Difference of {{kg}} ({{pct}}) — inside the 1% tolerance.",
+      "bad": "The split does not match",
+      "badDesc": "The split entered is {{diff}} against the net bridge weight: {{pct}}. Tolerance is 1%.",
+      "missing": "{{kg}} short",
+      "extra": "{{kg}} over",
+      "tolerance": "Tolerance: ±1%",
+      "fix": "Post the difference to",
+      "fixCta": "Adjust",
+      "fixed": "Difference posted to the chosen material."
+    },
+    "list": {
+      "title": "Tickets",
+      "onlyPending": "Only the ones that do not match",
+      "empty": "No tickets",
+      "emptyDesc": "Weighings show up here as soon as the route is back at the depot."
+    },
+    "saved": "Ticket saved.",
+    "pendingBadge": "Reconcile"
+  },
+  "mtr": {
+    "title": "Manifests",
+    "subtitle": "Waste transport manifest — generator, carrier and destination facility.",
+    "new": "New manifest",
+    "number": "Number",
+    "generator": "Generator",
+    "transporter": "Carrier",
+    "destination": "Destination facility",
+    "issuedAt": "Issued",
+    "lines": "Waste on the manifest",
+    "addLine": "Add waste",
+    "material": "Material",
+    "kg": "Weight (kg)",
+    "class": "Class",
+    "totalKg": "Total on the manifest",
+    "issue": "Issue manifest",
+    "issued": "Manifest {{number}} issued.",
+    "refusedTitle": "This manifest cannot be issued",
+    "refusedText": "Sort this out before the manifest can leave:",
+    "preview": "Preview",
+    "previewHint": "This is what the driver takes printed.",
+    "print": "Print",
+    "licensed": "Licensed classes",
+    "licenseUntil": "Licensed until",
+    "statusFilter": "Status",
+    "draftBadge": "Draft",
+    "columns": {
+      "number": "Number",
+      "generator": "Generator",
+      "destination": "Facility",
+      "kg": "Weight",
+      "status": "Status",
+      "issuedAt": "Issued"
+    },
+    "issues": {
+      "generator": "Pick the waste generator.",
+      "transporter": "Pick the licensed carrier.",
+      "destination": "Pick the destination facility.",
+      "noLines": "Add at least one waste line to the manifest.",
+      "lineMaterial": "Line {{line}}: pick the material.",
+      "lineKg": "Line {{line}} ({{material}}): enter a weight greater than zero.",
+      "classNotLicensed": "{{destination}} is not licensed for {{class}} — the permit only covers {{licensed}}.",
+      "licenseExpired": "The permit for {{destination}} expired on {{until}}.",
+      "notFound": "Manifest not found."
+    },
+    "empty": "No manifests",
+    "emptyDesc": "Issue the first manifest from a reconciled weighing.",
+    "canceled": "Manifest cancelled.",
+    "received": "Receipt confirmed by the facility.",
+    "markReceived": "Confirm receipt",
+    "markCanceled": "Cancel manifest",
+    "saved": "Draft saved."
+  },
+  "clients": {
+    "title": "Clients",
+    "subtitle": "Generators with a contract, frequency, materials and address.",
+    "new": "New client",
+    "edit": "Edit client",
+    "searchPlaceholder": "Name, contact or district",
+    "filterKind": "Kind",
+    "filterActive": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "columns": {
+      "name": "Client",
+      "kind": "Kind",
+      "frequency": "Frequency",
+      "materials": "Materials",
+      "city": "City",
+      "since": "Client since",
+      "status": "Status"
+    },
+    "form": {
+      "name": "Legal or trading name",
+      "kind": "Kind of generator",
+      "cnpj": "Company ID",
+      "contact": "Contact person",
+      "email": "Email",
+      "phone": "Phone",
+      "street": "Street and number",
+      "district": "District",
+      "city": "City",
+      "uf": "State",
+      "zip": "Postcode",
+      "frequency": "Pickup frequency",
+      "materials": "Contracted materials",
+      "contractSince": "Contract since",
+      "active": "Contract active"
+    },
+    "saved": "Client saved.",
+    "removed": "Client removed.",
+    "confirmRemove": "Remove this client from the records?",
+    "empty": "No client matches these filters",
+    "emptyDesc": "Adjust the search or add the first generator.",
+    "settlementTitle": "Month settlement",
+    "settlementNote": "Recyclable credit minus the disposal cost for the chosen month.",
+    "diversionTitle": "Client landfill diversion"
+  },
+  "materialsAdmin": {
+    "title": "Materials & pricing",
+    "subtitle": "Class, unit, price per tonne and destination for every material.",
+    "new": "New material",
+    "edit": "Edit material",
+    "columns": {
+      "name": "Material",
+      "stream": "Stream",
+      "class": "Class",
+      "price": "R$/t",
+      "co2": "CO₂e/kg",
+      "destination": "Destination",
+      "accepted": "Accepted"
+    },
+    "form": {
+      "name": "Material name",
+      "stream": "Stream",
+      "class": "Waste class",
+      "price": "Price per tonne (R$)",
+      "priceHint": "Negative when the company pays the generator — cardboard and aluminium, for instance.",
+      "co2": "CO₂e factor (kg per kg)",
+      "co2Hint": "Table factor used in the public dashboard estimate.",
+      "destination": "Final destination",
+      "howToPrepare": "How to prepare it",
+      "accepted": "We accept this material",
+      "refusalReason": "Reason for refusing",
+      "icon": "Icon",
+      "color": "Colour"
+    },
+    "saved": "Material saved.",
+    "removed": "Material removed.",
+    "confirmRemove": "Remove this material from the table?",
+    "credit": "Credit",
+    "debit": "Debit",
+    "empty": "No materials",
+    "emptyDesc": "Add the first material so the weighbridge has something to split."
+  },
+  "reports": {
+    "title": "Reports",
+    "subtitle": "Diversion per client, revenue against cost per material and route productivity.",
+    "month": "Month",
+    "tabs": {
+      "diversion": "Diversion per client",
+      "finance": "Revenue × cost",
+      "productivity": "Productivity"
+    },
+    "diversion": {
+      "title": "Landfill diversion per client",
+      "subtitle": "The month's weighings split by the estimated volume of the stops served.",
+      "columns": {
+        "client": "Client",
+        "total": "Weighed",
+        "diverted": "Diverted",
+        "rate": "Rate"
+      },
+      "empty": "No weighing this month"
+    },
+    "finance": {
+      "title": "Revenue × cost per material",
+      "subtitle": "Negatively priced recyclables come in as credit; residual and hazardous, as cost.",
+      "columns": {
+        "material": "Material",
+        "kg": "Weight",
+        "value": "Value"
+      },
+      "credits": "Credits to the generator",
+      "debits": "Disposal cost",
+      "net": "Result for the month",
+      "favorClient": "In the client's favour",
+      "favorCompany": "Due from the client",
+      "note": "A negative total is not an error: it means the material sold paid more than the disposal cost.",
+      "byClient": "Settlement per client",
+      "empty": "No movement this month"
+    },
+    "productivity": {
+      "title": "Productivity per route",
+      "subtitle": "Net bridge weight over the stops served and the route window.",
+      "columns": {
+        "route": "Route",
+        "date": "Date",
+        "vehicle": "Vehicle",
+        "stops": "Stops",
+        "net": "Net",
+        "perStop": "kg/stop",
+        "perHour": "kg/hour"
+      },
+      "empty": "No finished route this month"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Profile, company, permits and preferences.",
+    "tabs": {
+      "profile": "Profile",
+      "company": "Company",
+      "licenses": "Permits",
+      "preferences": "Preferences"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "registration": "Technical manager registration",
+      "phone": "Phone"
+    },
+    "company": {
+      "name": "Legal name",
+      "document": "Company ID",
+      "address": "Address",
+      "city": "City",
+      "site": "Website",
+      "tolerance": "Weighbridge split tolerance (%)",
+      "toleranceHint": "Above this the ticket stays pending reconciliation."
+    },
+    "licenses": {
+      "destinations": "Destination facilities",
+      "transporters": "Carriers",
+      "columns": {
+        "name": "Name",
+        "kind": "Kind",
+        "classes": "Licensed classes",
+        "until": "Licensed until",
+        "status": "Status",
+        "number": "Number"
+      },
+      "valid": "Valid",
+      "expiring": "Expiring soon",
+      "expired": "Expired",
+      "note": "Issuing a manifest reads this table: a class outside the permit, or an expired permit, blocks it."
+    },
+    "preferences": {
+      "darkMode": "Dark theme",
+      "darkModeHint": "Applies to the public site and to the operations area.",
+      "language": "Language",
+      "emailAlerts": "Email me when a ticket does not reconcile",
+      "cookieBanner": "Show the cookie notice again"
+    },
+    "danger": {
+      "title": "Reset the demo",
+      "text": "Returns routes, weighings, manifests and clients to the original data.",
+      "button": "Reset data",
+      "done": "Data reset."
+    },
+    "saved": "Settings saved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The address changed or never existed. Head back home or take a look at the material list.",
+    "home": "Go home",
+    "materials": "See materials"
+  },
+  "notifications": {
+    "overload": "{{route}} is over capacity",
+    "divergence": "Ticket {{ticket}} is outside tolerance",
+    "license": "The permit for {{name}} expires on {{date}}",
+    "draft": "Manifest {{number}} is still a draft"
+  },
+  "cookie": {
+    "title": "This site uses cookies",
+    "desc": "We only keep what is needed to remember your theme, your language and the last request you opened.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "footer": {
+    "tagline": "Source separation with a planned route, a weighbridge with tare, a checked manifest and a landfill diversion rate at the end of the month.",
+    "rights": "All rights reserved.",
+    "notice": "Permits",
+    "help": "Help",
+    "privacy": "Privacy",
+    "terms": "Terms of use"
+  }
+}

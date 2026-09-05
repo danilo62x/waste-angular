@@ -1,0 +1,811 @@
+{
+  "brand": "Ciclo",
+  "brandFull": "Ciclo — Recogida y Reciclaje",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Sin resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "back": "Volver",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "edit": "Editar",
+    "remove": "Eliminar",
+    "add": "Añadir",
+    "all": "Todos",
+    "theme": "Tema",
+    "loading": "Cargando",
+    "actions": "Acciones",
+    "status": "Estado",
+    "viewAll": "Ver todo",
+    "optional": "opcional",
+    "filters": "Filtros",
+    "clearFilters": "Limpiar filtros",
+    "sortBy": "Ordenar por",
+    "total": "Total",
+    "details": "Detalles",
+    "yes": "Sí",
+    "no": "No",
+    "none": "Ninguno",
+    "grid": "Cuadrícula",
+    "list": "Lista",
+    "date": "Fecha",
+    "period": "Periodo",
+    "month": "Mes",
+    "client": "Cliente",
+    "material": "Material",
+    "vehicle": "Vehículo",
+    "driver": "Conductor",
+    "route": "Ruta",
+    "weight": "Peso",
+    "print": "Imprimir",
+    "export": "Exportar",
+    "apply": "Aplicar",
+    "today": "Hoy",
+    "estimate": "estimación",
+    "class": "Clase",
+    "stream": "Flujo",
+    "kg": "kg",
+    "ton": "t",
+    "perTon": "por tonelada",
+    "itemsCount_one": "{{count}} elemento",
+    "itemsCount_other": "{{count}} elementos",
+    "clientsCount_one": "{{count}} cliente",
+    "clientsCount_other": "{{count}} clientes",
+    "stopsCount_one": "{{count}} parada",
+    "stopsCount_other": "{{count}} paradas",
+    "materialsCount_one": "{{count}} material",
+    "materialsCount_other": "{{count}} materiales",
+    "routesCount_one": "{{count}} ruta",
+    "routesCount_other": "{{count}} rutas",
+    "ticketsCount_one": "{{count}} tique",
+    "ticketsCount_other": "{{count}} tiques",
+    "reasonsCount_one": "{{count}} pendiente",
+    "reasonsCount_other": "{{count}} pendientes"
+  },
+  "nav": {
+    "home": "Inicio",
+    "materials": "Qué reciclamos",
+    "services": "Servicios",
+    "schedule": "Solicitar recogida",
+    "transparency": "Transparencia",
+    "login": "Entrar",
+    "register": "Registrarse",
+    "dashboard": "Área de operación"
+  },
+  "appNav": {
+    "operationSection": "Operación",
+    "registrySection": "Registros",
+    "accountSection": "Cuenta",
+    "dashboard": "Resumen",
+    "routes": "Rutas",
+    "pickups": "Recogidas",
+    "scale": "Báscula",
+    "mtr": "Manifiestos",
+    "clients": "Clientes",
+    "materials": "Materiales y precios",
+    "reports": "Informes",
+    "settings": "Configuración",
+    "notifications": "Notificaciones",
+    "collapse": "Contraer menú",
+    "logout": "Salir",
+    "viewSite": "Ver el sitio público",
+    "newRoute": "Nueva ruta",
+    "alertTitle": "Necesita atención",
+    "alertDesc_one": "{{count}} ruta por encima de la capacidad",
+    "alertDesc_other": "{{count}} rutas por encima de la capacidad",
+    "openAlert": "Abrir las rutas"
+  },
+  "auth": {
+    "loginTitle": "Entrar en el área de operación",
+    "loginSubtitle": "Arma la ruta, pesa el camión, emite el manifiesto y cierra el mes.",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Regístrate para seguir las recogidas de tu contrato.",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "remember": "Recordarme",
+    "forgot": "Olvidé la contraseña",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando",
+    "registerCta": "Crear cuenta",
+    "registering": "Creando",
+    "noAccount": "¿Aún no tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "loginLink": "Entrar",
+    "loginError": "No se pudo entrar. Revisa los datos e inténtalo de nuevo.",
+    "loginSuccess": "Bienvenido de vuelta.",
+    "registerSuccess": "Cuenta creada.",
+    "demoTitle": "Cuenta de demostración",
+    "demoHint": "Cualquier correo y contraseña entran en esta demostración.",
+    "terms": "He leído y acepto el contrato de servicio y la política de privacidad."
+  },
+  "stream": {
+    "reciclavel": "Reciclable",
+    "organico": "Orgánico",
+    "rejeito": "Rechazo",
+    "perigoso": "Peligroso"
+  },
+  "wasteClass": {
+    "I": "Clase I",
+    "II-A": "Clase II-A",
+    "II-B": "Clase II-B",
+    "I_desc": "Peligroso",
+    "II-A_desc": "No inerte",
+    "II-B_desc": "Inerte"
+  },
+  "kind": {
+    "condominio": "Edificio residencial",
+    "escola": "Escuela",
+    "industria": "Industria",
+    "comercio": "Comercio",
+    "evento": "Evento"
+  },
+  "frequency": {
+    "semanal": "Semanal",
+    "quinzenal": "Quincenal",
+    "mensal": "Mensual",
+    "sob-demanda": "Bajo demanda"
+  },
+  "pickupStatus": {
+    "solicitada": "Solicitada",
+    "agendada": "Programada",
+    "em-rota": "En ruta",
+    "coletada": "Recogida",
+    "cancelada": "Cancelada"
+  },
+  "routeStatus": {
+    "planejada": "Planificada",
+    "em-curso": "En curso",
+    "concluida": "Concluida"
+  },
+  "mtrStatus": {
+    "rascunho": "Borrador",
+    "emitido": "Emitido",
+    "recebido": "Recibido",
+    "cancelado": "Cancelado"
+  },
+  "destinationKind": {
+    "aterro": "Vertedero",
+    "triagem": "Planta de clasificación",
+    "compostagem": "Compostaje",
+    "coprocessamento": "Coprocesamiento"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Recogida selectiva con trazabilidad",
+      "title": "El residuo de tu edificio sale de aquí con nombre, peso y destino",
+      "subtitle": "Recogemos, pesamos en la báscula y emitimos el manifiesto. Recibes la tasa de desvío de vertedero del mes — y cuando el reciclable rinde más de lo que cuesta la gestión, la factura cierra a tu favor.",
+      "cta": "Solicitar una recogida",
+      "secondary": "Ver qué reciclamos",
+      "badge": "Licencia CADRI 118.4402"
+    },
+    "stats": {
+      "title": "Los últimos 12 meses, directo de la báscula",
+      "diverted": "Desviado del vertedero",
+      "total": "Total recogido",
+      "rate": "Tasa de desvío",
+      "co2": "CO₂e evitado",
+      "clients": "Clientes activos",
+      "note": "Cifras derivadas de los pesajes del periodo — ninguna se escribe a mano."
+    },
+    "how": {
+      "title": "Cómo funciona",
+      "subtitle": "Cuatro pasos entre la solicitud y el informe firmado.",
+      "s1": { "title": "Diagnóstico", "text": "Visitamos, medimos el volumen por flujo y definimos los contenedores de cada planta." },
+      "s2": { "title": "Recogida en la ventana", "text": "La ruta respeta la ventana de atención y el límite de carga del vehículo." },
+      "s3": { "title": "Báscula y reparto", "text": "Entrada y salida en la báscula: el neto se reparte por material y se concilia antes de cerrar." },
+      "s4": { "title": "Manifiesto e informe", "text": "Manifiesto emitido al gestor autorizado y la tasa de desvío en tu panel." }
+    },
+    "kinds": {
+      "title": "A quién atendemos",
+      "subtitle": "Cada tipo de generador tiene su logística — y su contrato.",
+      "condominio": "Recogida semanal puerta a puerta, orientación al vecino e informe para la junta.",
+      "escola": "Programa pedagógico, orgánico de cocina y retirada de electrónicos.",
+      "industria": "Volumen alto, clase I bajo control y manifiesto contrastado con la licencia del gestor.",
+      "comercio": "Cartón y vidrio de alta rotación, con ventana fuera de la hora punta.",
+      "evento": "Montaje, equipo de clasificación in situ e informe de desvío al terminar."
+    },
+    "materials": {
+      "title": "Qué entra en el camión",
+      "subtitle": "Doce materiales en cuatro flujos, con el precio por tonelada a la vista.",
+      "cta": "Ver la lista completa"
+    },
+    "testimonials": {
+      "title": "Quien ya mide su propia basura",
+      "subtitle": "Tres contratos, tres motivos distintos."
+    },
+    "cta": {
+      "title": "¿Quieres saber cuánto de tu residuo puede salir del vertedero?",
+      "text": "Hacemos el diagnóstico sin coste y devolvemos la estimación por flujo en una semana.",
+      "button": "Solicitar recogida"
+    }
+  },
+  "materials": {
+    "title": "Qué reciclamos",
+    "subtitle": "Busca el material, mira si entra en el camión, cómo prepararlo y a dónde va.",
+    "searchPlaceholder": "Cartón, orgánico, lámparas…",
+    "filterStream": "Flujo",
+    "accepted": "Lo aceptamos",
+    "notAccepted": "No lo aceptamos",
+    "why": "Por qué",
+    "howToPrepare": "Cómo prepararlo",
+    "destination": "Destino final",
+    "price": "Precio por tonelada",
+    "priceCredit": "Pagamos al generador",
+    "priceDebit": "Coste de gestión",
+    "priceZero": "Sin coste",
+    "priceNote": "Un precio negativo es un crédito en la factura: quien genera cobra por el material.",
+    "co2": "CO₂e evitado por tonelada",
+    "co2Note": "Factor de tabla — estimación, no medición.",
+    "empty": "Ningún material con ese término",
+    "emptyDesc": "Prueba con el nombre común o con el flujo (reciclable, orgánico, rechazo, peligroso).",
+    "cta": "Solicitar recogida de este material"
+  },
+  "services": {
+    "title": "Servicios",
+    "subtitle": "Cuatro contratos, del edificio residencial al residuo peligroso.",
+    "includesTitle": "Qué incluye",
+    "cta": "Pedir propuesta",
+    "items": {
+      "programada": {
+        "name": "Recogida programada",
+        "desc": "Ruta fija semanal o quincenal, contenedores identificados por flujo e informe mensual de desvío."
+      },
+      "cacamba": {
+        "name": "Contenedor y roll-on",
+        "desc": "Contenedor estacionario para obra, reforma y gran generador, con cambio programado y pesaje en báscula."
+      },
+      "evento": {
+        "name": "Recogida de evento",
+        "desc": "Plan de residuos, equipo de clasificación in situ e informe de desvío entregado en 72 h."
+      },
+      "perigoso": {
+        "name": "Gestión de peligrosos",
+        "desc": "Clase I con clasificación, envasado, transporte autorizado y manifiesto contrastado con la licencia del gestor."
+      }
+    },
+    "includes": {
+      "bins": "Contenedores identificados por flujo",
+      "route": "Ruta fija con ventana de atención",
+      "report": "Informe mensual de desvío de vertedero",
+      "mtr": "Manifiesto emitido en cada carga",
+      "drop": "Colocación del contenedor en la dirección",
+      "swap": "Cambio programado sin parar la obra",
+      "weight": "Pesaje en báscula de camiones",
+      "plan": "Plan de gestión del evento",
+      "staff": "Equipo de clasificación in situ",
+      "classify": "Clasificación del residuo según NBR 10004",
+      "pack": "Envasado y etiquetado según norma",
+      "licensed": "Gestor autorizado para la clase"
+    }
+  },
+  "schedule": {
+    "title": "Solicitar recogida",
+    "subtitle": "Tres pasos: quién genera, qué sale y cuándo podemos entrar.",
+    "steps": {
+      "one": "Generador",
+      "two": "Materiales y volumen",
+      "three": "Ventana de atención"
+    },
+    "step1": {
+      "title": "Quién genera el residuo",
+      "company": "Nombre del edificio, escuela o empresa",
+      "kind": "Tipo de generador",
+      "contact": "Persona de contacto",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "city": "Ciudad",
+      "uf": "Provincia"
+    },
+    "step2": {
+      "title": "Qué va a salir",
+      "materials": "Materiales",
+      "materialsHint": "Elige al menos uno. Los materiales que no aceptamos no aparecen en la lista.",
+      "estimatedKg": "Volumen estimado por recogida (kg)",
+      "estimatedHint": "Una estimación basta: lo confirmamos en la báscula."
+    },
+    "step3": {
+      "title": "Cuándo podemos entrar",
+      "date": "Fecha deseada",
+      "from": "Desde",
+      "to": "Hasta",
+      "note": "Observación para el conductor",
+      "notePlaceholder": "Portería, rampa, altura libre del garaje…"
+    },
+    "next": "Continuar",
+    "back": "Volver",
+    "submit": "Enviar solicitud",
+    "required": "Completa los campos obligatorios de este paso.",
+    "pickOne": "Elige al menos un material.",
+    "summary": "Resumen",
+    "success": "Solicitud enviada",
+    "successDesc": "Guardamos el número {{code}}. La operación confirma la ventana en un día hábil.",
+    "newRequest": "Hacer otra solicitud",
+    "seeMaterials": "Ver la lista de materiales"
+  },
+  "transparency": {
+    "title": "Transparencia",
+    "subtitle": "El mismo número que va en el informe del cliente, abierto para que cualquiera lo compruebe.",
+    "kpi": {
+      "diverted": "Desviado del vertedero",
+      "total": "Total pesado",
+      "rate": "Tasa de desvío",
+      "co2": "CO₂e evitado"
+    },
+    "monthTitle": "Toneladas desviadas por mes",
+    "monthSubtitle": "Reciclable más orgánico frente a todo lo que pasó por la báscula.",
+    "compositionTitle": "Composición por material",
+    "compositionSubtitle": "Participación de cada material en lo pesado en el periodo.",
+    "streamTitle": "Participación por flujo",
+    "methodTitle": "Cómo se construye el número",
+    "methodText": "La tasa de desvío es `(reciclable + orgánico) ÷ total pesado`. Todo sale del reparto de los pesajes de báscula, con la tara descontada. El CO₂e usa un factor fijo por material y se presenta como estimación.",
+    "period": "Últimos 12 meses"
+  },
+  "dashboard": {
+    "title": "Resumen",
+    "subtitle": "El día de la operación en una pantalla: carga, báscula y manifiesto.",
+    "kpi": {
+      "collectedToday": "Recogido hoy",
+      "diversion": "Desvío de vertedero (30 d)",
+      "routesRunning": "Rutas en curso",
+      "mtrPending": "Manifiestos pendientes"
+    },
+    "chart": {
+      "title": "Recogida por día",
+      "subtitle": "Neto de báscula de los últimos 30 días."
+    },
+    "composition": {
+      "title": "Composición por material",
+      "subtitle": "Participación en el neto pesado en los últimos 30 días."
+    },
+    "alerts": {
+      "title": "Alertas",
+      "overload": "{{route}} supera {{kg}} la capacidad a partir de la parada {{order}}",
+      "divergence": "Tique {{ticket}} con {{pct}} de diferencia en el reparto",
+      "license": "{{name}} con licencia hasta {{date}}",
+      "drafts_one": "{{count}} manifiesto en borrador a la espera de emisión",
+      "drafts_other": "{{count}} manifiestos en borrador a la espera de emisión",
+      "none": "Nada pendiente por aquí.",
+      "noneDesc": "Rutas dentro de la capacidad, báscula conciliada y manifiestos al día."
+    },
+    "routesToday": {
+      "title": "Rutas de hoy",
+      "empty": "Ninguna ruta para hoy",
+      "emptyDesc": "Arma la ruta del día para que el conductor salga con el orden de las paradas."
+    }
+  },
+  "routes": {
+    "title": "Rutas",
+    "subtitle": "Por día y por vehículo, con la ocupación de la carga siempre a la vista.",
+    "filterDate": "Fecha",
+    "filterVehicle": "Vehículo",
+    "filterStatus": "Estado",
+    "columns": {
+      "code": "Ruta",
+      "date": "Fecha",
+      "vehicle": "Vehículo",
+      "driver": "Conductor",
+      "stops": "Paradas",
+      "load": "Ocupación",
+      "status": "Estado"
+    },
+    "overflowTitle": "Capacidad superada",
+    "overflowText": "{{kg}} por encima del límite del vehículo, a partir de la parada {{order}}.",
+    "withinCapacity": "Dentro de la capacidad",
+    "open": "Abrir ruta",
+    "empty": "Ninguna ruta con estos filtros",
+    "emptyDesc": "Cambia el día o el vehículo para ver la planificación.",
+    "onlyOverloaded": "Solo las que se pasan"
+  },
+  "route": {
+    "back": "Volver a las rutas",
+    "subtitle": "{{vehicle}} · {{driver}}",
+    "tabs": {
+      "stops": "Paradas",
+      "map": "Mapa",
+      "run": "Ejecución"
+    },
+    "load": {
+      "title": "Ocupación de la carga",
+      "used": "Carga estimada",
+      "capacity": "Capacidad útil",
+      "free": "Holgura",
+      "over": "Exceso"
+    },
+    "stops": {
+      "title": "Secuencia de paradas",
+      "subtitle": "Arrastra para reordenar — el acumulado se recalcula al instante.",
+      "order": "Orden",
+      "generator": "Generador",
+      "window": "Ventana",
+      "kg": "Estimado",
+      "cumulative": "Acumulado",
+      "status": "Estado",
+      "empty": "Ruta sin paradas",
+      "emptyDesc": "Añade el primer generador para que el conductor tenga por dónde empezar.",
+      "moveUp": "Subir",
+      "moveDown": "Bajar",
+      "remove": "Quitar de la ruta",
+      "removed": "Parada eliminada de la ruta.",
+      "reordered": "Orden de las paradas actualizado."
+    },
+    "add": {
+      "title": "Encajar parada",
+      "generator": "Generador",
+      "kg": "Volumen estimado (kg)",
+      "from": "Ventana — desde",
+      "to": "Ventana — hasta",
+      "note": "Observación",
+      "cta": "Encajar en la ruta",
+      "accepted": "Parada encajada: quedan {{kg}} de holgura.",
+      "refusedTitle": "No cabe esta parada",
+      "refusedText": "Con esta parada la ruta cerraría en {{total}}, {{over}} por encima de la capacidad de {{capacity}} del {{vehicle}}. La carga ya supera el tope a partir de la parada {{order}}.",
+      "refusedHint": "Quita una parada, divide el volumen o cambia a un vehículo mayor."
+    },
+    "map": {
+      "title": "Trazado esquemático",
+      "subtitle": "Las paradas en orden de atención — no es una ruta de navegación.",
+      "depot": "Cochera",
+      "legendStop": "Parada",
+      "legendOver": "Tras el exceso"
+    },
+    "run": {
+      "title": "Lista del conductor",
+      "subtitle": "Lo que debe estar hecho antes, durante y después de la ruta.",
+      "progress": "{{done}} de {{total}} completados",
+      "markCollected": "Marcar recogida",
+      "markSkipped": "Marcar cancelada",
+      "statusChanged": "Estado de la parada actualizado.",
+      "checklist": {
+        "c1": "Comprobar la tara del vehículo en la báscula antes de salir",
+        "c2": "Llevar los contenedores identificados por flujo",
+        "c3": "Registrar la ventana de llegada en cada parada",
+        "c4": "No superar la capacidad útil del vehículo",
+        "c5": "Pesar a la vuelta y cerrar el reparto por material",
+        "c6": "Emitir el manifiesto de cada destino del día"
+      }
+    }
+  },
+  "pickups": {
+    "title": "Recogidas",
+    "subtitle": "Solicitudes abiertas y recogidas ya ejecutadas en las rutas.",
+    "tabs": {
+      "requests": "Solicitudes",
+      "done": "Recogidas en ruta"
+    },
+    "columns": {
+      "code": "Referencia",
+      "client": "Generador",
+      "kind": "Tipo",
+      "materials": "Materiales",
+      "kg": "Estimado",
+      "window": "Ventana",
+      "date": "Fecha",
+      "status": "Estado",
+      "route": "Ruta",
+      "order": "Parada"
+    },
+    "filterStatus": "Estado",
+    "filterClient": "Generador",
+    "filterMaterial": "Material",
+    "fromSite": "Vino del sitio",
+    "schedule": "Programar",
+    "scheduled": "Solicitud programada.",
+    "cancel": "Cancelar",
+    "canceled": "Solicitud cancelada.",
+    "empty": "Ninguna recogida con estos filtros",
+    "emptyDesc": "Limpia los filtros o elige otro periodo."
+  },
+  "scale": {
+    "title": "Báscula",
+    "subtitle": "Entrada y salida del vehículo, tara descontada y reparto conciliado.",
+    "newTicket": "Nuevo tique",
+    "ticket": "Tique",
+    "route": "Ruta",
+    "vehicle": "Vehículo",
+    "operator": "Operador",
+    "in": "Entrada",
+    "out": "Salida",
+    "gross": "Bruto",
+    "tare": "Tara",
+    "net": "Neto",
+    "formula": "neto = bruto − tara",
+    "lines": "Reparto por material",
+    "addMaterial": "Añadir material",
+    "declared": "Suma del reparto",
+    "check": {
+      "title": "Conciliación del reparto",
+      "ok": "El reparto cuadra con la báscula",
+      "okDesc": "Diferencia de {{kg}} ({{pct}}) — dentro de la tolerancia del 1%.",
+      "bad": "El reparto no cuadra",
+      "badDesc": "El reparto indicado está {{diff}} frente al neto de la báscula: {{pct}}. La tolerancia es del 1%.",
+      "missing": "faltan {{kg}}",
+      "extra": "sobran {{kg}}",
+      "tolerance": "Tolerancia: ±1%",
+      "fix": "Cargar la diferencia en",
+      "fixCta": "Ajustar",
+      "fixed": "Diferencia cargada en el material elegido."
+    },
+    "list": {
+      "title": "Tiques",
+      "onlyPending": "Solo los que no cuadran",
+      "empty": "Ningún tique",
+      "emptyDesc": "Los pesajes aparecen aquí en cuanto la ruta vuelve a la cochera."
+    },
+    "saved": "Tique guardado.",
+    "pendingBadge": "Conciliar"
+  },
+  "mtr": {
+    "title": "Manifiestos",
+    "subtitle": "Manifiesto de transporte de residuos — generador, transportista y gestor.",
+    "new": "Nuevo manifiesto",
+    "number": "Número",
+    "generator": "Generador",
+    "transporter": "Transportista",
+    "destination": "Gestor de destino",
+    "issuedAt": "Emisión",
+    "lines": "Residuos manifestados",
+    "addLine": "Añadir residuo",
+    "material": "Material",
+    "kg": "Peso (kg)",
+    "class": "Clase",
+    "totalKg": "Total manifestado",
+    "issue": "Emitir manifiesto",
+    "issued": "Manifiesto {{number}} emitido.",
+    "refusedTitle": "No se puede emitir",
+    "refusedText": "Hay que resolver esto antes de que salga el manifiesto:",
+    "preview": "Vista previa",
+    "previewHint": "Es lo que sale impreso para el conductor.",
+    "print": "Imprimir",
+    "licensed": "Clases autorizadas",
+    "licenseUntil": "Licencia hasta",
+    "statusFilter": "Estado",
+    "draftBadge": "Borrador",
+    "columns": {
+      "number": "Número",
+      "generator": "Generador",
+      "destination": "Gestor",
+      "kg": "Peso",
+      "status": "Estado",
+      "issuedAt": "Emisión"
+    },
+    "issues": {
+      "generator": "Elige el generador del residuo.",
+      "transporter": "Elige el transportista autorizado.",
+      "destination": "Elige el gestor de destino.",
+      "noLines": "Incluye al menos un residuo en el manifiesto.",
+      "lineMaterial": "Línea {{line}}: elige el material.",
+      "lineKg": "Línea {{line}} ({{material}}): indica un peso mayor que cero.",
+      "classNotLicensed": "{{destination}} no está autorizado para {{class}} — la licencia solo cubre {{licensed}}.",
+      "licenseExpired": "La licencia de {{destination}} venció el {{until}}.",
+      "notFound": "Manifiesto no encontrado."
+    },
+    "empty": "Ningún manifiesto",
+    "emptyDesc": "Emite el primer manifiesto a partir de un pesaje conciliado.",
+    "canceled": "Manifiesto cancelado.",
+    "received": "Recepción confirmada por el gestor.",
+    "markReceived": "Confirmar recepción",
+    "markCanceled": "Cancelar manifiesto",
+    "saved": "Borrador guardado."
+  },
+  "clients": {
+    "title": "Clientes",
+    "subtitle": "Generadores con contrato, frecuencia, materiales y dirección.",
+    "new": "Nuevo cliente",
+    "edit": "Editar cliente",
+    "searchPlaceholder": "Nombre, contacto o barrio",
+    "filterKind": "Tipo",
+    "filterActive": "Estado",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "columns": {
+      "name": "Cliente",
+      "kind": "Tipo",
+      "frequency": "Frecuencia",
+      "materials": "Materiales",
+      "city": "Ciudad",
+      "since": "Cliente desde",
+      "status": "Estado"
+    },
+    "form": {
+      "name": "Razón social o nombre",
+      "kind": "Tipo de generador",
+      "cnpj": "CIF",
+      "contact": "Persona de contacto",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "street": "Calle y número",
+      "district": "Barrio",
+      "city": "Ciudad",
+      "uf": "Provincia",
+      "zip": "Código postal",
+      "frequency": "Frecuencia de recogida",
+      "materials": "Materiales contratados",
+      "contractSince": "Contrato desde",
+      "active": "Contrato activo"
+    },
+    "saved": "Cliente guardado.",
+    "removed": "Cliente eliminado.",
+    "confirmRemove": "¿Eliminar este cliente del registro?",
+    "empty": "Ningún cliente con estos filtros",
+    "emptyDesc": "Ajusta la búsqueda o registra el primer generador.",
+    "settlementTitle": "Liquidación del mes",
+    "settlementNote": "Crédito de reciclable menos el coste de gestión en el mes elegido.",
+    "diversionTitle": "Desvío de vertedero del cliente"
+  },
+  "materialsAdmin": {
+    "title": "Materiales y precios",
+    "subtitle": "Clase, unidad, precio por tonelada y destino de cada material.",
+    "new": "Nuevo material",
+    "edit": "Editar material",
+    "columns": {
+      "name": "Material",
+      "stream": "Flujo",
+      "class": "Clase",
+      "price": "R$/t",
+      "co2": "CO₂e/kg",
+      "destination": "Destino",
+      "accepted": "Aceptado"
+    },
+    "form": {
+      "name": "Nombre del material",
+      "stream": "Flujo",
+      "class": "Clase del residuo",
+      "price": "Precio por tonelada (R$)",
+      "priceHint": "Negativo cuando la empresa paga al generador — cartón y aluminio, por ejemplo.",
+      "co2": "Factor de CO₂e (kg por kg)",
+      "co2Hint": "Factor de tabla usado en la estimación del panel público.",
+      "destination": "Destino final",
+      "howToPrepare": "Cómo prepararlo",
+      "accepted": "Aceptamos este material",
+      "refusalReason": "Motivo del rechazo",
+      "icon": "Icono",
+      "color": "Color"
+    },
+    "saved": "Material guardado.",
+    "removed": "Material eliminado.",
+    "confirmRemove": "¿Eliminar este material de la tabla?",
+    "credit": "Crédito",
+    "debit": "Débito",
+    "empty": "Ningún material",
+    "emptyDesc": "Registra el primer material para que la báscula tenga qué repartir."
+  },
+  "reports": {
+    "title": "Informes",
+    "subtitle": "Desvío por cliente, ingreso frente a coste por material y productividad de ruta.",
+    "month": "Mes",
+    "tabs": {
+      "diversion": "Desvío por cliente",
+      "finance": "Ingreso × coste",
+      "productivity": "Productividad"
+    },
+    "diversion": {
+      "title": "Desvío de vertedero por cliente",
+      "subtitle": "Reparto de los pesajes del mes por el volumen estimado de las paradas atendidas.",
+      "columns": {
+        "client": "Cliente",
+        "total": "Pesado",
+        "diverted": "Desviado",
+        "rate": "Tasa"
+      },
+      "empty": "Sin pesaje este mes"
+    },
+    "finance": {
+      "title": "Ingreso × coste por material",
+      "subtitle": "El reciclable de precio negativo entra como crédito; rechazo y peligroso, como coste.",
+      "columns": {
+        "material": "Material",
+        "kg": "Peso",
+        "value": "Valor"
+      },
+      "credits": "Créditos al generador",
+      "debits": "Coste de gestión",
+      "net": "Resultado del mes",
+      "favorClient": "A favor del cliente",
+      "favorCompany": "A cobrar del cliente",
+      "note": "Un total negativo no es un error: significa que el material vendido pagó más de lo que costó la gestión.",
+      "byClient": "Liquidación por cliente",
+      "empty": "Sin movimiento este mes"
+    },
+    "productivity": {
+      "title": "Productividad por ruta",
+      "subtitle": "Neto de báscula dividido por las paradas atendidas y por la ventana de la ruta.",
+      "columns": {
+        "route": "Ruta",
+        "date": "Fecha",
+        "vehicle": "Vehículo",
+        "stops": "Paradas",
+        "net": "Neto",
+        "perStop": "kg/parada",
+        "perHour": "kg/hora"
+      },
+      "empty": "Sin ruta concluida este mes"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Perfil, empresa, licencias y preferencias.",
+    "tabs": {
+      "profile": "Perfil",
+      "company": "Empresa",
+      "licenses": "Licencias",
+      "preferences": "Preferencias"
+    },
+    "profile": {
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "role": "Cargo",
+      "registration": "Registro del responsable técnico",
+      "phone": "Teléfono"
+    },
+    "company": {
+      "name": "Razón social",
+      "document": "CIF",
+      "address": "Dirección",
+      "city": "Ciudad",
+      "site": "Sitio web",
+      "tolerance": "Tolerancia del reparto de báscula (%)",
+      "toleranceHint": "Por encima de eso el tique queda pendiente de conciliación."
+    },
+    "licenses": {
+      "destinations": "Gestores de destino",
+      "transporters": "Transportistas",
+      "columns": {
+        "name": "Nombre",
+        "kind": "Tipo",
+        "classes": "Clases autorizadas",
+        "until": "Licencia hasta",
+        "status": "Estado",
+        "number": "Número"
+      },
+      "valid": "Vigente",
+      "expiring": "Vence pronto",
+      "expired": "Vencida",
+      "note": "La emisión del manifiesto consulta esta tabla: una clase fuera de la licencia, o una licencia vencida, la bloquea."
+    },
+    "preferences": {
+      "darkMode": "Tema oscuro",
+      "darkModeHint": "Vale para el sitio público y para el área de operación.",
+      "language": "Idioma",
+      "emailAlerts": "Avisarme por correo cuando un tique no cuadre",
+      "cookieBanner": "Mostrar el aviso de cookies otra vez"
+    },
+    "danger": {
+      "title": "Restaurar la demostración",
+      "text": "Devuelve rutas, pesajes, manifiestos y clientes a los datos originales.",
+      "button": "Restaurar datos",
+      "done": "Datos restaurados."
+    },
+    "saved": "Configuración guardada."
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "La dirección cambió o nunca existió. Vuelve al inicio o mira la lista de materiales.",
+    "home": "Ir al inicio",
+    "materials": "Ver materiales"
+  },
+  "notifications": {
+    "overload": "{{route}} está por encima de la capacidad",
+    "divergence": "Tique {{ticket}} fuera de tolerancia",
+    "license": "La licencia de {{name}} vence el {{date}}",
+    "draft": "El manifiesto {{number}} sigue en borrador"
+  },
+  "cookie": {
+    "title": "Este sitio usa cookies",
+    "desc": "Guardamos solo lo necesario para recordar tu tema, tu idioma y la última solicitud abierta.",
+    "policy": "Política de privacidad",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  },
+  "footer": {
+    "tagline": "Recogida selectiva con ruta planificada, báscula con tara, manifiesto conciliado y tasa de desvío de vertedero al cierre del mes.",
+    "rights": "Todos los derechos reservados.",
+    "notice": "Licencias",
+    "help": "Ayuda",
+    "privacy": "Privacidad",
+    "terms": "Términos de uso"
+  }
+}
