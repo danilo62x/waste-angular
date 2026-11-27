@@ -6,8 +6,6 @@
 
 Uma empresa de coleta seletiva com os dois lados, feita em Angular 19, TypeScript e Tailwind CSS v4: o site público, onde o condomínio, a escola ou a indústria descobre o que é aceito e agenda a coleta, e a área da operação, onde a rota é montada, o caminhão é pesado e o manifesto é emitido. As cinco coisas que fazem disto um sistema de resíduo, e não um admin genérico, estão todas ligadas: a rota **recusa** a parada que estouraria a capacidade do veículo, dizendo quantos quilos passaram e a partir de qual parada; a balança desconta a tara e confere o rateio por material contra o líquido, mostrando a diferença em quilos **e** em porcentagem; o MTR não sai enquanto os três elos não estiverem preenchidos e a classe couber na licença do destinador — e diz exatamente o que falta; a taxa de desvio de aterro é derivada das pesagens, nunca digitada; e o acerto do mês pode fechar **negativo**, a favor do cliente, porque papelão e alumínio pagam mais do que custa destinar o rejeito. Doze materiais, trinta e oito clientes, quarenta e cinco rotas, sessenta e três pesagens e quarenta manifestos vêm como dados de exemplo, persistidos em `localStorage`, sem backend nenhum.
 
-Prévia ao vivo: https://template.dev.br/preview/waste-angular/
-
 ## Telas incluídas
 
 18 telas, cobrindo o site público e a área autenticada:
@@ -114,11 +112,7 @@ O mesmo sistema existe em cinco stacks, todas com as mesmas telas e a mesma iden
 - Laravel 11 + Blade: https://github.com/danilo62x/waste-laravel
 - HTML estático: https://github.com/danilo62x/waste-html
 
-O catálogo completo de templates grátis e pagos está em https://template.dev.br
-
-## Apoie o projeto
-
-Este template é grátis e licenciado MIT. Se ele economizou seu tempo, você pode apoiar com uma doação em https://template.dev.br/doar?template=waste-angular
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 

@@ -6,8 +6,6 @@
 
 A waste collection company with both of its sides, built with Angular 19, TypeScript and Tailwind CSS v4: the public site where a building, a school or a factory finds out what we take and books a pickup, and the operations area where the route is planned, the truck is weighed and the manifest is issued. The five things that make this a waste system rather than a generic admin are all wired: a route that **refuses** the stop that would blow the vehicle's payload, saying by how many kilos and from which stop onwards; a weighbridge that deducts the tare and reconciles the per-material split against the net weight, showing the difference in kilos *and* in percent; a waste transport manifest that will not issue until the three links are filled and the waste class fits the receiving facility's permit — and that says exactly what is missing; a landfill diversion rate derived from the weighings rather than typed into a field; and a monthly settlement that can close **negative**, in the client's favour, because cardboard and aluminium pay more than the residual costs to dispose of. Twelve materials, thirty-eight clients, forty-five routes, sixty-three weighings and forty manifests ship as seed data, persisted to `localStorage`, so nothing needs a backend.
 
-Live preview: https://template.dev.br/preview/waste-angular/
-
 ## Pages included
 
 18 screens, covering the public site and the authenticated area:
@@ -114,11 +112,7 @@ The same system exists in five stacks, all sharing the screens and the visual id
 - Laravel 11 + Blade: https://github.com/danilo62x/waste-laravel
 - Static HTML: https://github.com/danilo62x/waste-html
 
-The full catalog of free and paid templates is at https://template.dev.br
-
-## Support this project
-
-This template is free and MIT licensed. If it saves you time, you can support the work with a donation at https://template.dev.br/doar?template=waste-angular
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
